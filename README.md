@@ -6,3 +6,7 @@ This project contains installation and maintenance documentation for a hydraulic
 
 - [Installation](docs/installation.md)
 - [Maintenance](docs/maintenance.md)
+
+## Version
+
+Current documentation version: 1.0
