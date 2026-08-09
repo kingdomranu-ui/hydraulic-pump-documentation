@@ -35,6 +35,8 @@ Only trained installation and maintenance personnel may perform this procedure.
 
 Confirm that the pump is securely mounted and that all hydraulic connections are correctly installed.
 
+Inspect all hydraulic connections for leakage before operating the machine.
+
 ## Related information
 
 For servicing instructions, see [Hydraulic Pump Maintenance](maintenance.md).
